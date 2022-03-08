@@ -29,5 +29,13 @@ Once design was completed we set out to develop the software. During iteration #
 <img width="659" alt="Screen Shot 2022-03-08 at 12 21 25 AM" src="https://user-images.githubusercontent.com/80590323/157171505-569fd754-d7c6-4ffe-8b2c-99f3efb996fb.png">
 
 <br>
+To create a smooth experience for the user we thought it would be best to design a start screen that would then prompt the user on how to begin a new game. For the time being as during this iteration our user story was to create a functioning prototype we kept it very simple.
+<br>
 
 
+<img width="799" alt="Screen Shot 2022-03-08 at 12 25 18 AM" src="https://user-images.githubusercontent.com/80590323/157171914-c3b9ddc5-f19f-4d0c-b8a7-3caa88b6a675.png">
+<br> 
+We then went forward with developing a game over screen for when a user steered their snake into its body. Again because this is a prototype that we are creating for this iteration we kept the design very simple. The screen will tell the user that the game is over and display their final score. It will also prompt the user how to start a new game should they decide they wish to play again.
+<br>
+<img width="797" alt="Screen Shot 2022-03-08 at 12 24 40 AM" src="https://user-images.githubusercontent.com/80590323/157172189-7fb5b1cc-cd18-4f28-805e-436a1afad818.png">
+<br>
