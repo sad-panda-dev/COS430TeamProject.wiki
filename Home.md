@@ -11,17 +11,7 @@ We decided that in order to create a snake game that could be played by many dif
 <br>
 <img width="450" alt="Screen Shot 2022-03-07 at 11 34 41 PM" src="https://user-images.githubusercontent.com/80590323/157166818-7c4b2f31-8e71-4968-970f-4d6286c55046.png">
 <br>
-Before getting into any of the other diagrams it felt like a natural place to start was the Use Case Diagram, so that is where we started.<br>
-## Use Case Diagram
-pass<br>
+Along with daily stand up meetings we implemented a trello board to keep track of tasks needed to be completed in order to keep up with our milestone timelines. The added functionality of the trello board also helps to make sure that we were using our time as efficiently as possible by letting each other know when a task was being worked on, just in case it was not mentioned during the stand up meeting.
 <br>
-Then we progressed into the Class Diagram
-## Class Diagram
-pass<br>
+<img width="262" alt="Screen Shot 2022-03-07 at 11 39 16 PM" src="https://user-images.githubusercontent.com/80590323/157167320-5f32cab9-6082-4070-a7f4-5149dc29c29f.png">
 <br>
-Followed by the Sequence Diagram
-## Sequence Diagram
-<!--![Diagram Image Link](./GameExperience.puml)-->
-
-
-
