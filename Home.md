@@ -27,5 +27,5 @@ We then went on to design the software through the use of UML diagrams, more spe
 Once design was completed we set out to develop the software. During iteration #1 we decided that our user story was to create a functioning prototype of the snake game, if there was enough time we would try to tackle the teleportation aspect of the game, but given the fact that each team member was not super familiar with the python programming language and the pygame library we would give ourselves the option of pushing teleportation to iteration #2 if we needed to. We first developed the basic mechanics of the game using pygame's drawing functionality for the snake and the food. We used that same functionality to create the grid that the snake would be moving on. From there we decided to put the users current score in the upper left hand corner of the screen.
 <br>
 
-<img width="1440" alt="Screen Shot 2022-03-08 at 12 18 21 AM" src="https://user-images.githubusercontent.com/80590323/157171171-724c977e-a382-4fa4-8408-b3ea093c16bb.png">
+
 <br>
