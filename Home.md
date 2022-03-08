@@ -47,5 +47,5 @@ If you wish to download and play the prototype game at this stage you will have 
 1) You first will need to make sure that python3 is downloaded on your computer, you can go to https://www.python.org and follow the instructions to download for whatever operating system you are using.<br>
 2) From there you will need to download the pygame library, this can be achieved by running the following command in your terminal or command line: <br>
 pip install pygame <br>
-3) Next you will want to setup a new folder on your machine to store the program. Then you can clone the repository from the master branch within this repo and store that clone on your local machine within that folder.
+3) Next you will want to setup a new folder on your machine to store the program. Then you can clone the repository from the master branch within this repo and store that clone on your local machine within that folder. <br>
 4) From there you can either run the main.py file from an IDE ( I would highly recommend pycharm) or from the command line/ terminal.
