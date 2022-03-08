@@ -7,6 +7,10 @@ Our teams secondary task for the project was to implement the standard practices
 <br>
 <img width="332" alt="Screen Shot 2022-03-07 at 11 29 49 PM" src="https://user-images.githubusercontent.com/80590323/157166353-fdafde38-d4da-4370-82fd-6aabc78d1243.png">
 <br>
+We decided that in order to create a snake game that could be played by many different end users that we wanted our game to be a desktop application and that we wanted it to be cross-platform. With this in mind it seemed that Pythons pygame library would be an optimal choice for developing our game.
+<br>
+<img width="450" alt="Screen Shot 2022-03-07 at 11 34 41 PM" src="https://user-images.githubusercontent.com/80590323/157166818-7c4b2f31-8e71-4968-970f-4d6286c55046.png">
+<br>
 Before getting into any of the other diagrams it felt like a natural place to start was the Use Case Diagram, so that is where we started.<br>
 ## Use Case Diagram
 pass<br>
@@ -18,5 +22,6 @@ pass<br>
 Followed by the Sequence Diagram
 ## Sequence Diagram
 <!--![Diagram Image Link](./GameExperience.puml)-->
+
 
 
