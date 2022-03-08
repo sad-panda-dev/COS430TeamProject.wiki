@@ -19,7 +19,8 @@ Along with daily stand up meetings we implemented a trello board to keep track o
 <br>
 <img width="1430" alt="Screen Shot 2022-03-07 at 11 46 33 PM" src="https://user-images.githubusercontent.com/80590323/157168054-131f189b-271d-4b38-b928-d2ff48ac1980.png">
 <br>
-# Iteration 1
+#Iteration 1
+<br>
 We then went on to design the software through the use of UML diagrams, more specifically Class, Use Case, Sequence and Deployment diagrams. These are contained within the readme file in the main repo.
 <br>
 Once design was completed we set out to develop the software. During iteration #1 we decided that our user story was to create a functioning prototype of the snake game, if there was enough time we would try to tackle the teleportation aspect of the game, but given the fact that each team member was not super familiar with the python programming language and the pygame library we would give ourselves the option of pushing teleportation to iteration #2 if we needed to. We 
